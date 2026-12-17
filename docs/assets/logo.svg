@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 144" width="144" height="144" role="img" aria-labelledby="title">
+  <title id="title">KiteDesk</title>
+  <rect width="144" height="144" rx="32" fill="#7a332b"/>
+  <g transform="translate(22 12)" color="#fff8eb"><path d="M10 32 59 3 91 47 39 93Z" fill="#fadd81"/><path d="M10 32 91 47 39 93Z" fill="#ef8b65"/><path d="M59 3 91 47 39 93Z" fill="#e75743"/><path d="M39 93Q38 106 55 104T69 118" fill="none" stroke="currentColor" stroke-width="2.8"/></g>
+</svg>

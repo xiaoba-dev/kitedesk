@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="380" viewBox="0 0 1440 380" role="img" aria-labelledby="title">
+  <title id="title">KiteDesk</title>
+  <defs>
+    <clipPath id="frame"><rect width="1440" height="380" rx="28"/></clipPath>
+    <linearGradient id="sky" x2=".22" y2="1">
+      <stop stop-color="#f8b687"/><stop offset=".57" stop-color="#ffdfae"/><stop offset="1" stop-color="#fff1d6"/>
+    </linearGradient>
+    <radialGradient id="light" cx=".24" cy=".45" r=".76">
+      <stop stop-color="#fff6dc"/><stop offset="1" stop-color="#fff1c8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fffbe5"/><stop offset="1" stop-color="#fff3be" stop-opacity=".3"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2=".7" y2="1">
+      <stop stop-color="#ff7042"/><stop offset="1" stop-color="#ce3826"/>
+    </linearGradient>
+    <linearGradient id="ridge" x2="0" y2="1">
+      <stop stop-color="#cf5137"/><stop offset="1" stop-color="#ed8858"/>
+    </linearGradient>
+    <path id="pine" d="M0 0l-4 16 2-1-6 12 4-1-7 13 5-2-9 14 6-1-9 11 16-3v9h4v-9l16 3-9-11 6 1-9-14 5 2-7-13 4 1-6-12 2 1z"/>
+    <g id="grove"><use href="#pine" transform="translate(0 23) scale(.66)"/><use href="#pine" x="18"/><use href="#pine" transform="translate(34 18) scale(.81)"/><use href="#pine" transform="translate(49 31) scale(.55)"/></g>
+    <path id="bird" d="M0 3Q9 1 16 10Q21 1 34 0Q20 5 16 15Q12 7 0 3"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1440" height="380" fill="url(#sky)"/>
+    <rect width="1440" height="380" fill="url(#light)"/>
+    <circle cx="1091" cy="216" r="176" fill="url(#sun)"/>
+    <g fill="#fff5cc" opacity=".75">
+      <path d="M-20 90q40-28 87-12 53-37 100-1 26-9 69 4l141 4-397 10zM593 123q57-6 96-5 57-19 92-4 29-6 49 0l101 3zM1231 79q42-4 61-12 33-15 67-5 36-25 89-14v26z"/>
+      <path d="M25 111q110-8 163-5zM552 61q106-6 183-4zM837 180q90-10 180-5zM1186 107l197-8-47 7z"/>
+    </g>
+    <g fill="#84402d">
+      <use href="#bird" transform="translate(786 89) rotate(-14) scale(.94)"/>
+      <use href="#bird" transform="translate(846 63) rotate(6) scale(.61)"/>
+      <use href="#bird" transform="translate(858 103) rotate(-8) scale(.48)"/>
+    </g>
+    <path fill="#ffce91" d="M0 210L137 254 214 243 344 278 451 257 548 263 736 210 800 222 897 185 987 217 1052 197 1199 234 1277 193 1440 156V380H0Z"/>
+    <path fill="#f8ab73" d="M0 239L118 255 173 274 247 268 304 292 412 297 546 277 722 230 809 242 961 209 1058 240 1168 224 1302 163 1335 178 1440 130V380H0Z"/>
+    <path fill="#f18a5f" d="M0 171L55 217 113 236 252 276 396 315 724 295 852 265 952 280 1047 249 1135 255 1238 213 1283 211 1396 154 1440 148V380H0Z"/>
+    <path fill="url(#ridge)" d="M0 213L94 258 154 266 331 328 457 343 544 331 699 289 818 257 874 263 913 277 1003 291 1145 273 1242 236 1311 224 1440 182V380H0Z"/>
+    <path fill="#ffe1a5" d="M447 338C710 332 735 276 860 286S990 277 1061 274Q960 286 979 291T877 299C645 305 871 318 748 339S622 355 782 380H403Z"/>
+    <path fill="#af402e" d="M0 220Q121 261 176 288T431 337Q521 342 653 325Q590 342 736 359L841 380H0ZM1440 215Q1314 267 1267 265T990 319L806 343 1023 382H1440Z"/>
+    <path fill="#793027" d="M0 261Q121 278 207 319T574 380H0ZM1440 244Q1318 266 1247 305T929 380H1440Z"/>
+    <g fill="#793027">
+      <use href="#grove" transform="translate(70 248) scale(.63)"/><use href="#grove" transform="translate(123 282) scale(.48)"/>
+      <use href="#grove" transform="translate(1253 269) scale(.5)"/><use href="#grove" transform="translate(1291 234) scale(.79)"/>
+    </g>
+    <g fill="#4c2322">
+      <path d="M0 292Q73 300 164 351L336 380H0ZM1440 271Q1424 271 1339 316L1204 349 1109 380H1440Z"/>
+      <use href="#grove" transform="translate(2 219) scale(1.42)"/><use href="#grove" transform="translate(76 283) scale(.9)"/>
+      <use href="#grove" transform="translate(1290 284) scale(.82)"/><use href="#grove" transform="translate(1350 216) scale(1.5)"/>
+      <use href="#pine" transform="translate(1422 165) scale(1.92)"/>
+    </g>
+    <path d="M1082 209C1047 285 883 135 818 210C763 273 946 263 884 199C820 133 738 272 555 267"
+          stroke="#a13624" stroke-width="3.7" stroke-linecap="round" fill="none"/>
+    <path fill="#d24129" d="M1021 218l16 11-16 9zM1052 218l-15 11 14 10zM967 194l-13 14-16-10 3 23 13-13 15 9z"/>
+    <g transform="translate(1004 19) scale(2)">
+      <path d="M10 32 59 3 91 47 39 95Z" fill="#ffad34"/>
+      <path d="M10 32 91 47 39 95Z" fill="#ff7143"/>
+      <path d="M59 3 91 47 39 95Z" fill="url(#face)"/>
+      <path d="M51 39.6 91 47 39 95Z" fill="#b02a20" opacity=".63"/>
+      <path d="M10 32 51 39.6 59 3Z" fill="#ffb93f"/>
+      <path d="M10 32 51 39.6 39 95" fill="none" stroke="#ffd07c" stroke-width=".85"/>
+    </g>
+    <text x="127" y="220" font-family="-apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-weight="700" font-size="150" letter-spacing="-4" fill="#51201b">KiteDesk</text>
+  </g>
+</svg>

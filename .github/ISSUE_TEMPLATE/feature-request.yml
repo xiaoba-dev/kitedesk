@@ -1,0 +1,26 @@
+name: 功能建议 · Feature request
+description: 说说希望在 Mac 上完成的事。Describe one thing you want to do on your Mac.
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        只用虚构例子。不要粘贴客户资料、密钥、录音或私人文稿。
+        Use fictional examples only. Leave out customer data, secrets, audio and private documents.
+  - type: textarea
+    id: task
+    attributes:
+      label: 你想完成什么？ / What would you like to do?
+      description: 可以只写一句平时会说的话。One sentence in your own words is enough.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期结果与当前困难 / Desired result and current difficulty
+    validations:
+      required: true
+  - type: textarea
+    id: boundaries
+    attributes:
+      label: 有哪些内容或操作应当避开？ / What should stay off limits?

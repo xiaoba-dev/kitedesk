@@ -1,0 +1,47 @@
+name: 语音与停止 · Voice and stop
+description: 区分听写、播报与共享状态。Separate transcription, playback and sharing.
+title: "[Voice] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        公开表单。只写虚构例句，不要附录音、真实屏幕或凭据。疑似隐私或安全事件请改看 [安全报告](https://github.com/xiaoba-dev/kitedesk/blob/main/SECURITY.md)。
+        Public form. Use fictional examples. No audio, real screenshots or credentials. Use the security policy for possible privacy or security incidents.
+  - type: input
+    id: setup
+    attributes:
+      label: 系统、应用版本和样表 / macOS, app version and sample
+    validations:
+      required: true
+  - type: dropdown
+    id: phase
+    attributes:
+      label: 发生在哪一步？ / Which stage?
+      options:
+        - 首次授权 / First permission request
+        - 收音 / Listening
+        - 播报 / Playback
+        - 等待续听 / Waiting for next turn
+        - 停止 / Stopping
+        - 不确定 / Unsure
+    validations:
+      required: true
+  - type: textarea
+    id: prompts
+    attributes:
+      label: 原话与听写 / Prompts and transcript
+      description: 分别写首问、追问和系统转写。Separate the first question, follow-up and transcript.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 预期、实际所见和所闻 / Expected, seen and heard
+      description: 请分别写字幕和播报，不确定就注明。Separate captions from audio. Mark unknowns.
+    validations:
+      required: true
+  - type: textarea
+    id: after-stop
+    attributes:
+      label: 停止后的状态 / After stopping
+      description: 怎样停止？共享、收音和播报是否各自结束？ How did you stop? Did sharing, listening and playback each end?

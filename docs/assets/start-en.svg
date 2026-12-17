@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="38" viewBox="0 0 106 38" role="img" aria-labelledby="title">
+  <title id="title">Build</title>
+  <rect x=".5" y=".5" width="105" height="37" rx="19" fill="#913725" stroke="#913725"/>
+  <g transform="translate(21 10)" fill="none" stroke="#fff9f0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m2 4 6 5-6 5m7 0h7"/>
+  </g>
+  <text x="65" y="24.2" text-anchor="middle" fill="#fff9f0" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14.5" font-weight="600">Build</text>
+</svg>

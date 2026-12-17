@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="38" viewBox="0 0 96 38" role="img" aria-labelledby="title">
+  <title id="title">试一试</title>
+  <rect x=".5" y=".5" width="95" height="37" rx="19" fill="#fff4e5" stroke="#dfb8a1"/>
+  <g transform="translate(13 10)" fill="none" stroke="#712c21" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 2.5h12a1.5 1.5 0 0 1 1.5 1.5v8a1.5 1.5 0 0 1-1.5 1.5H8L3 17v-3.5A1.5 1.5 0 0 1 1.5 12V4A1.5 1.5 0 0 1 3 2.5Z"/><path d="M5.5 7h7m-7 3h4"/>
+  </g>
+  <text x="59.5" y="24.2" text-anchor="middle" fill="#712c21" font-family="-apple-system, BlinkMacSystemFont, PingFang SC, Microsoft YaHei, Arial, sans-serif" font-size="14.5" font-weight="600">试一试</text>
+</svg>

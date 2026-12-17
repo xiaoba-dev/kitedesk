@@ -1,0 +1,41 @@
+name: 识别或使用问题 · Bug report
+description: 用虚构数据复现一个问题。Reproduce one problem with fictional data.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        内容公开。仅用虚构数据，不附原始文档、私人截图、密钥或录音。疑似安全问题请改看 [安全报告](https://github.com/xiaoba-dev/kitedesk/blob/main/SECURITY.md)。
+        This report is public. Use fictional data only. No real documents, private screenshots, secrets or audio. For security concerns, see the security policy instead.
+  - type: input
+    id: versions
+    attributes:
+      label: macOS 与 KiteDesk 版本 / Versions
+      placeholder: macOS … · KiteDesk …
+    validations:
+      required: true
+  - type: dropdown
+    id: source
+    attributes:
+      label: 来源 / Source
+      options:
+        - 试用样表 / Built-in sample
+        - 选择窗口 / Selected window
+        - 构建或启动 / Build or launch
+        - 其他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 怎样复现？ / Steps to reproduce
+      description: 请列出最小样表、输入方式和两句原话。Include sample rows, input method and exact prompts if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: difference
+    attributes:
+      label: 预期与实际结果 / Expected and actual results
+      description: 第一次与改问法后的结果分开记录。Separate first attempts from retries.
+    validations:
+      required: true
