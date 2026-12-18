@@ -1,0 +1,66 @@
+name: Community CI
+'on':
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: community-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  checks:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    outputs:
+      swift: ${{ steps.scope.outputs.swift }}
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - id: scope
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before || '4c849d58ff18c8083c0b546805a78fff479f4eaa' }}
+        run: |
+          set -euo pipefail
+          python3 -B scripts/ci_guard.py "$BASE" --public >> "$GITHUB_OUTPUT"
+      - name: Offline checks
+        run: bash scripts/ci.sh check
+
+  mac:
+    needs: checks
+    if: github.event_name != 'push' && (needs.checks.outputs.swift == 'true' || github.event_name == 'workflow_dispatch')
+    runs-on: macos-15
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - run: bash scripts/ci.sh mac
+
+  gate:
+    needs: [checks, mac]
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Require the expected jobs
+        env:
+          CHECKS: ${{ needs.checks.result }}
+          SWIFT: ${{ needs.checks.outputs.swift }}
+          MAC: ${{ needs.mac.result }}
+        run: |
+          set -euo pipefail
+          [[ "$CHECKS" == success ]] || exit 1
+          [[ "$SWIFT" == true || "$SWIFT" == false ]] || exit 1
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch || ( "$GITHUB_EVENT_NAME" == pull_request && "$SWIFT" == true ) ]]; then
+            [[ "$MAC" == success ]] || exit 1
+          else
+            [[ "$MAC" == skipped ]] || exit 1
+          fi
