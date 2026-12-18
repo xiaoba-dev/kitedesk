@@ -2,6 +2,8 @@
 
 <p align="center"><strong>解放双手，用声音掌控 Mac</strong><br>KiteDesk 是一款开源语音助手。我们想对标 <a href="https://openai.com/index/meet-skydive/">OpenAI 的 Skydive</a>，让你用对话完成跨应用任务。</p>
 
+<p align="center"><a href="https://kitedesk.dev/">访问官网 ↗</a></p>
+
 <p align="center">
   <a href="#start"><img src="docs/assets/start-zh.svg" width="84" alt="快速开始"></a>
   <a href="#demo"><img src="docs/assets/demo-zh.svg" width="76" alt="试一试"></a>

@@ -2,6 +2,8 @@
 
 <p align="center"><strong>Hands free. Voice in control.</strong><br>KiteDesk is an open-source voice assistant for Mac. We’re working toward hands-free control across apps, inspired by <a href="https://openai.com/index/meet-skydive/">OpenAI’s Skydive</a>.</p>
 
+<p align="center"><a href="https://kitedesk.dev/en">Website ↗</a></p>
+
 <p align="center">
   <a href="#start"><img src="docs/assets/start-en.svg" width="84" alt="Build from source"></a>
   <a href="#demo"><img src="docs/assets/demo-en.svg" width="76" alt="Try the prompts"></a>
