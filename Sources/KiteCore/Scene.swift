@@ -7,6 +7,7 @@ public struct LocatedText:Sendable,Equatable {
 }
 
 public struct Scene:Sendable,Equatable {
+    @TaskLocal static var traceFixture = false
     let gaps:[CGRect]
     public let bands:[[String]]
     public let table:[[String]]
@@ -71,6 +72,16 @@ public struct Scene:Sendable,Equatable {
                 if neighbor.count == first.count { continue }
                 findGaps(in:neighbor,columns:first,y:anchor.box.midY)
             }
+        }
+        if Self.traceFixture {
+            // Only the public fixture test opts in. Never log recognized text.
+            func geometry(_ box:CGRect) -> [Int] {
+                [box.minX, box.minY, box.width, box.height].map { Int(($0 * 10000).rounded()) }
+            }
+            for (i,row) in ordered.enumerated() {
+                print("Fixture row \(i)",row.map { geometry($0.box) })
+            }
+            print("Fixture gaps",missing.map(geometry))
         }
         gaps = missing
         table = candidates.count == 1 && !suspectHeader ? candidates[0].map{$0.map(\.text)} : []

@@ -82,7 +82,8 @@ final class SceneTests:XCTestCase {
         let url = base.appendingPathComponent("Fixtures/board-c.png")
         let source = try XCTUnwrap(CGImageSourceCreateWithURL(url as CFURL,nil))
         let image = try XCTUnwrap(CGImageSourceCreateImageAtIndex(source,0,nil))
-        let scene = try Recognition.scene(image)
+        let scene = try Scene.$traceFixture.withValue(true) { try Recognition.scene(image) }
+        XCTAssertTrue(scene.gaps.isEmpty, "The complete fixture must have no missing cells")
         XCTAssertEqual(scene.table,voiceBoard)
         var d = ScreenDialogue()
         d.observe(scene)
