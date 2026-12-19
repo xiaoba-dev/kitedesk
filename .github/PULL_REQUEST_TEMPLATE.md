@@ -16,4 +16,8 @@
 
 [贡献指南 / Contributing](https://github.com/xiaoba-dev/kitedesk/blob/main/CONTRIBUTING.md) · [English](https://github.com/xiaoba-dev/kitedesk/blob/main/CONTRIBUTING.en.md)
 
-DCO 1.1 尚属提案。若已自愿签署，请逐提交核对 `Signed-off-by`。勾选清单不能代替签署。 / DCO 1.1 is a proposal. If you signed off voluntarily, check each commit for `Signed-off-by`. Checking a box does not sign a commit.
+**DCO 1.1 · 草案，未生效 / Draft, not in effect**
+
+当前签署自愿。拟按 PR 首次创建时间（含草稿）判断适用范围。请核对每笔提交及每位作者自己的 `Signed-off-by`。勾选框不能代替签署。若使用 AI，请说明辅助范围、素材来源和测试结果。
+
+Sign-off is voluntary today. The proposed policy uses the original PR creation time, including drafts. Check each author’s own `Signed-off-by` on every commit. A checkbox cannot serve as a signature. Describe any AI assistance, sources and tests.

@@ -40,6 +40,8 @@ Run `bash scripts/ci.sh check` at the repository root for license, link and work
 
 > **Draft only.** The project remains under [MIT](LICENSE), with no separate CLA required. Manual review would begin for new contributions after maintainers announce an effective date. There is no automated gate or retroactive rewrite of existing commits.
 
+**When would this apply?** Sign-off is voluntary today. If approved, we will publish the same effective time in UTC in both guides. We propose using the original PR creation time, including drafts. Earlier PRs keep their original rules even if reopened, marked ready or updated. Reviewers would check every commit in PRs opened on or after that time, including PRs from maintainers.
+
 **Scope.** The proposal covers commits from contributors and maintainers containing code, docs, translations, fixtures or artwork. Feedback requires no sign-off. Before including work from an issue in the repository, ask its author for a patch or confirm permission separately.
 
 Read the [Developer Certificate of Origin 1.1](https://developercertificate.org/). Signing off a commit certifies your right to submit the contribution under MIT. It also acknowledges that your contribution and the personal information submitted with it may be kept publicly indefinitely and redistributed. You retain your copyright. Confirm employer and third-party permissions and preserve required notices.
@@ -54,5 +56,9 @@ git log -1 --format=%B
 Check for your `Signed-off-by` line at the end of the commit message. Lowercase `-s` adds a declaration. Uppercase `-S` requests a cryptographic signature. For edits made in the browser, check the resulting commit message too.
 
 **Missing sign-off?** If the latest commit is yours and has not been shared, confirm you can sign off, then run `git commit --amend --no-edit -s` and check again. For a shared branch or multiple authors, coordinate in the PR and let each author correct their own commits. Never sign for another person or overwrite shared history unilaterally.
+
+**Working together.** Sign only for your own contribution. For a joint commit, each co-author should personally confirm and add their own sign-off. A `Co-authored-by` trailer alone is insufficient. Ask the original author if identity or permission is unclear.
+
+**Maintainer review.** Before merging, review the author names, email addresses and sign-off trailers for every commit in the current PR. Examples in the body, checkboxes and the merger’s signature cannot cover someone else. Once the policy takes effect, wait for the original authors to fix missing or mismatched sign-offs. Review again after any update. Preserve credits, sign-offs and a link to the original PR when squashing. This draft does not block merges.
 
 **AI assistance.** Tools are welcome. Explain material use, how you checked sources and what you tested. Review the work yourself and take responsibility for your sign-off. Leave out anything you cannot confirm you have the right to submit.
