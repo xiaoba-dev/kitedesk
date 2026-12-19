@@ -90,7 +90,7 @@ We’ll measure how often people can finish a task correctly by voice alone, the
 
 [Share the request](https://github.com/xiaoba-dev/kitedesk/issues/new/choose) in the words you’d use with the assistant. If a follow-up failed, include both prompts, what you expected and what happened. Use fictional data only. Keep work documents, private screenshots, secrets and recordings out of issues.
 
-Sample tables, regression tests and translations are welcome. No sign-off is required today. We welcome feedback on our [draft DCO 1.1 policy](CONTRIBUTING.en.md) for new pull requests.
+We welcome Swift tests and translation improvements. Feedback needs no sign-off. Signing off commits is voluntary. [Read the DCO 1.1 draft and learn how to sign off](CONTRIBUTING.en.md#dco).
 
 <a name="support"></a>
 

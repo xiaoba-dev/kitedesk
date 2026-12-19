@@ -90,7 +90,7 @@ bash scripts/build.sh
 
 把你希望对助手说的那句话写进[功能建议](https://github.com/xiaoba-dev/kitedesk/issues/new/choose)。如果追问答错了，请保留两句原话、预期答案和实际结果。只用虚构数据，请勿上传工作文档、私人截图、密钥或录音。
 
-欢迎补一张样表、写一个复现测试，或改进翻译。目前反馈和提交改动都无需签署。我们计划对新 PR 采用 DCO 1.1，欢迎先看[贡献草案](CONTRIBUTING.md)并提出意见。
+欢迎补充 Swift 测试或改进翻译。反馈无需签署，提交改动时可自愿签署。[查看 DCO 1.1 草案和签署方法](CONTRIBUTING.md#dco)。
 
 <a name="support"></a>
 

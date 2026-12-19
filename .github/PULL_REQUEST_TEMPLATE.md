@@ -9,15 +9,15 @@
 
 ## 来源与责任 / Provenance
 
-<!-- 说明第三方代码、素材许可和实质性 AI 辅助内容，以及人工复核方式。Describe third-party sources, permissions, material AI assistance and human review. -->
+<!-- 请注明第三方来源和许可。AI 实质参与核心代码、设计或正文时，说明范围、来源核验、人工复核和测试结果。拼写修正、排版和译文润色无需披露。List third-party sources and permissions. If AI materially shaped core code, design or main text, describe its scope, source checks, human review and test results. Routine spelling fixes, formatting and translation polishing need no disclosure. -->
 
-- [ ] 已检查无隐私数据、密钥或签名材料。 / No private data, credentials or signing material.
+- [ ] 已检查无隐私数据、密钥或代码签名材料。 / No private data, credentials or code signing material.
 - [ ] 已说明新权限、联网或数据去向的变化，或确认无变化。 / Permission, network and data-flow changes are described or absent.
-
-[贡献指南 / Contributing](https://github.com/xiaoba-dev/kitedesk/blob/main/CONTRIBUTING.md) · [English](https://github.com/xiaoba-dev/kitedesk/blob/main/CONTRIBUTING.en.md)
 
 **DCO 1.1 · 草案，未生效 / Draft, not in effect**
 
-当前签署自愿。拟按 PR 首次创建时间（含草稿）判断适用范围。请核对每笔提交及每位作者自己的 `Signed-off-by`。勾选框不能代替签署。若使用 AI，请说明辅助范围、素材来源和测试结果。
+目前签署自愿，未签署不影响合并。若选择签署，请核对自己提交末尾的 `Signed-off-by`。勾选框不能代替签署。
 
-Sign-off is voluntary today. The proposed policy uses the original PR creation time, including drafts. Check each author’s own `Signed-off-by` on every commit. A checkbox cannot serve as a signature. Describe any AI assistance, sources and tests.
+Sign-off is voluntary. Missing sign-offs do not block merges. If you sign off, check your `Signed-off-by` trailer. A checkbox cannot replace it.
+
+[签署方法与适用范围](https://github.com/xiaoba-dev/kitedesk/blob/main/CONTRIBUTING.md#dco) · [How to sign off and which PRs the draft would cover](https://github.com/xiaoba-dev/kitedesk/blob/main/CONTRIBUTING.en.md#dco)
