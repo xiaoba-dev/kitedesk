@@ -32,6 +32,10 @@ On the built-in sample, try “分数最高的是哪个城市？” followed by 
 4. Read the proposal below, review your commits and open a pull request against `main` in `xiaoba-dev/kitedesk`. Use the template to explain the change, tests and third-party sources.
 5. Maintainers review scope, rights, privacy, tests and reproducibility. Address feedback in the PR. Preserve authorship and sign-offs on merge. Release notes can credit contributors by linking to the PR.
 
+## Local checks
+
+Run `bash scripts/ci.sh check` at the repository root for license, link and workflow checks. For code changes, also run `bash scripts/ci.sh mac` on a Mac. Use Git, Python 3.9+, Ruby and Swift 5.10+. Before pushing, run `python3 -B scripts/ci_guard.py "$(git merge-base origin/main HEAD)" --public` to inspect committed changes, including intermediate commits. Review diffs and messages before the first push. CI cannot protect content already uploaded. Discuss new binary fixtures or system control capabilities first.
+
 ## Proposed DCO 1.1 policy
 
 > **Draft only.** The project remains under [MIT](LICENSE), with no separate CLA required. Manual review would begin for new contributions after maintainers announce an effective date. There is no automated gate or retroactive rewrite of existing commits.

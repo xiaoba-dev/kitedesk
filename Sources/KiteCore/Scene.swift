@@ -62,13 +62,24 @@ public struct Scene:Sendable,Equatable {
                     findGaps(in:partial,columns:header,y:anchor.box.midY)
                 }
             }
+            let labelWidth = (first[1].box.minX - first[0].box.minX) * 0.9
+            let secondColumn = first[1].box.minX - 0.03
             for neighbor in ordered.dropFirst(index+1).prefix(3) {
                 guard let anchor = neighbor.first,
                       abs(last[0].box.midY-anchor.box.midY) < 3.5*spacing,
-                      anchor.box.width < (first[1].box.minX-first[0].box.minX)*0.9,
+                      anchor.box.width < labelWidth,
                       anchor.box.height >= last[0].box.height*0.76,
                       abs(first[0].box.minX-anchor.box.minX)<0.035 else { break }
                 if neighbor.count == first.count { continue }
+                // Vision can split a wide footer into adjacent boxes. Apply
+                // the same width limit to their span only if the line starts
+                // outside the grid and has no evidence in another column.
+                if neighbor.count > 1,
+                   region.allSatisfy({ anchor.box.minX < $0[0].box.minX }),
+                   let end = neighbor.map({ $0.box.maxX }).max(),
+                   end < secondColumn, end - anchor.box.minX >= labelWidth {
+                    continue
+                }
                 findGaps(in:neighbor,columns:first,y:anchor.box.midY)
             }
         }
